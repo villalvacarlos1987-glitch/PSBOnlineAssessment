@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Products</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;	
+padding: 0;
+background-color: gray;
+}
+
+nav {
+background-color: darkgreen;
+padding: 15px;
+text-align: right;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 20px;
+font-weight: bold;
+}
+
+nav a:hover {
+color: #ffd700;
+}
+
+.products-container {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+margin: 20px;
+}
+
+.product-card {
+background-color: white;
+border-radius: 10px;
+margin: 15px;
+width: 250px;
+text-align: center;
+padding: 20px;
+}
+
+.product-card img {
+width: 100%;
+}
+
+.product-card img:hover {
+transform: scale(1.1);
+}
+
+.product-card h3 {
+margin: 10px;
+}
+
+.price {
+font-size: 18px;
+color: #333;
+font-weight: bold;
+}
+
+.discount {
+font-size: 14px;
+color: red;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="products.html">Products</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="products-container">
+<div class="product-card">
+<img src="iphone17promax.webp" alt="Cellphone">
+<h3>iPhone 17 Pro Max 1TB</h3>
+<p class="price">759.900 BD</p>
+<p class="discount">10% Off</p>
+</div>
+
+<div class="product-card">
+<img src="S26Ultra.avif" alt="Cellphone">
+<h3>Samsung S26 Ultra 512GB</h3>
+<p class="price">552.000 BD</p>
+<p class="discount">10% Off</p>
+</div>
+
+<div class="product-card">
+<img src="iPad11.jpg" alt="iPad 11Gen">
+<h3>iPad 11th Gen 128GB</h3>
+<p class="price">138.900 BD</p>
+<p class="discount">5% Off</p>
+</div>
+        
+<div class="product-card">
+<img src="McBookAirM4.webp" alt="Laptop">
+<h3>McBook Air M4</h3>
+<p class="price">394.900 BD</p>
+<p class="discount">10% Off</p>
+</div>
+
+<div class="product-card">
+<img src="Smartwatch.jpg" alt="Smartwatch">
+<h3>Apple Watch Ultra 3 GPS + Cellular</h3>
+<p class="price">348.990 BD</p>
+<p class="discount">5% Off</p>
+</div>
+
+<div class="product-card">
+<img src="earpods.webp" alt="Headphones">
+<h3>Apple AirPods Pro 3 (2025)</h3>
+<p class="price">150.000 BD</p>
+<p class="discount">30% Off</p>
+</div>
+</div>
+
+</body>
+</html>
